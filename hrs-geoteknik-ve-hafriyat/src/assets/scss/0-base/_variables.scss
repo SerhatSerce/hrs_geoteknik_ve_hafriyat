@@ -1,0 +1,53 @@
+// src/assets/scss/0-base/_variables.scss
+
+// Ana Renk Paleti
+$primary-color: #1C2B39;       // Koyu Lacivert
+$accent-color: #B5733A;        // Bakır/Turuncu
+$background-color: #F5F5F5;    // Açık Gri
+$text-color: #333333;          // Koyu Gri
+$white: #FFFFFF;               // Beyaz
+$neutral-gray: #AAAAAA;        // Açıklama yazıları
+$success-color: #27AE60;       // Başarı/Onay
+$accent-hover: #D47B36;        // Hover rengi
+$black: #000000;               // Siyah
+$instagram: #B23A94;
+
+// Geriye dönük uyum için eski değişkenler
+$theme-color--default: $primary-color;
+$theme-color--default--light: #16222E;
+$theme-color--black: #222;
+$theme-color--black2: #11202D;
+$theme-color--black3: #05103B;
+$theme-color--black4: #313131;
+$theme-color--red1: #DE2021;
+$theme-color--red2: #D0021B;
+$theme-color--orange1: #F6732E;
+$theme-color--orange2: #FC844B;
+$theme-color--orange3: #FF732F;
+$theme-color--blue: #0C95EC;
+$theme-color--blue-dark: rgb(6, 121, 192);
+$theme-color--violet: #7F60D1;
+
+// Yazı Tipleri
+$font-family-name: 'Roboto', sans-serif;
+$heading-font-family-name: 'Roboto', sans-serif;
+$poppins: 'Poppins', sans-serif;
+
+// Body text ayarları
+$body-text-color: $text-color;
+$body-font-weight: 400;
+$body-line-height: 1.66;
+$body-font-size: 15px;
+$body-bg-color: $white;
+
+// Heading text
+$heading-text-color: $text-color;
+$heading-font-weight: 700;
+
+// Responsive Değişkenler
+$laptop-device : 'only screen and (min-width: 1200px) and (max-width: 1499px)';
+$desktop-device : 'only screen and (min-width: 992px) and (max-width: 1199px)';
+$tablet-device:'only screen and (min-width: 768px) and (max-width: 991px)';
+$large-mobile:'only screen and (max-width: 767px)';
+$small-mobile: 'only screen and (max-width: 575px)';
+$extra-small-mobile: 'only screen and (max-width: 479px)';
